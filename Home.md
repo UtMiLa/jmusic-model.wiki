@@ -1,3 +1,3 @@
 Welcome to the jmusic-model wiki!
 
-[pitch/position in models]
+[[pitch/position in models]]
