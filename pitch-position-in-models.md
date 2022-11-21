@@ -9,7 +9,7 @@ They also have a property `diatonicNumber` which is `pitchClass + 7 * (octave - 
 
 ## PitchClass
 
-`PitchClass `objects represent pitches without octave information. C#3 and C#5 have the same pitch class.
+`PitchClass `objects represent pitches without octave information. C#3 and C#5 have the same pitch class. C#3 does not have the same pitch class as C3 or Db3.
 
 They are defined like `Pitch`, except for octave information.
 
